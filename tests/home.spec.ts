@@ -96,6 +96,6 @@ test.describe('Home page', () => {
 		const archiveTitles = page.locator('[data-post-grid] h3');
 		expect(await archiveTitles.count()).toBe(9);
 		await expect(archiveTitles.filter({ hasText: 'Intent Alignment Reviews: Using AI to Justify Every Line of Code' })).toHaveCount(0);
-		await expect(archiveTitles.first()).toHaveText('Python yield, One next() at a Time');
+		await expect(archiveTitles.first()).toHaveText('One Second on the Clock, 5.8 Days of Waiting');
 	});
 });
